@@ -170,6 +170,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "91321905f6e4955af1ea49f64b7f994dcd0953d2796831f3ef52872d86189005"
+  },
+  {
+   "id": "mx1mpafxtvr4",
+   "at": 1795944024861,
+   "nick": "낙차큰케틀",
+   "tag": "9935",
+   "grinder": "Phantox pro",
+   "gkey": "phantoxpro",
+   "burr": "Mavo",
+   "setting": "8",
+   "d10": 693.4,
+   "d50": 1274.3,
+   "d90": 1757.1,
+   "fines": 1.2,
+   "n": 3670,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "5f2faf744ffb24b2488119abdd10f541f98552accd71985ec064891422b4bb76"
   }
  ]
 }
