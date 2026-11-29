@@ -151,6 +151,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "f307bd556cb3e03e27cbd42a992b0463497dc6615cd18806987d74edba441a74"
+  },
+  {
+   "id": "mx1mp9akqczn",
+   "at": 1795944023372,
+   "nick": "낙차큰케틀",
+   "tag": "9935",
+   "grinder": "mischief",
+   "gkey": "mischief",
+   "burr": "C40(25y)",
+   "setting": "24",
+   "d10": 534.5,
+   "d50": 995,
+   "d90": 1485,
+   "fines": 1.5,
+   "n": 4885,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "91321905f6e4955af1ea49f64b7f994dcd0953d2796831f3ef52872d86189005"
   }
  ]
 }
