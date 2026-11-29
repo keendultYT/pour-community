@@ -398,6 +398,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "7d45943bcfda6d2d8981ef128c8274cf6f1e3fa0f86c922a8db820fb2cd70cac"
+  },
+  {
+   "id": "mx1mpoouwuny",
+   "at": 1795944043326,
+   "nick": "낙차큰케틀",
+   "tag": "9935",
+   "grinder": "A4Z",
+   "gkey": "a4z",
+   "burr": "Femobook",
+   "setting": "160",
+   "d10": 713.4,
+   "d50": 1272.6,
+   "d90": 1726.8,
+   "fines": 1.4,
+   "n": 2590,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "b043b42be9c60bebdb7734936148ba27efead70b3855b8b38b46b893a91cfed3"
   }
  ]
 }
