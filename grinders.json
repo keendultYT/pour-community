@@ -284,6 +284,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "bb1411f08ace43973f8a0866a6d24db296759932153a84769e1b76b4a904cb43"
+  },
+  {
+   "id": "mx1mphw3ekyi",
+   "at": 1795944034515,
+   "nick": "낙차큰케틀",
+   "tag": "9935",
+   "grinder": "S5",
+   "gkey": "s5",
+   "burr": "Timemore",
+   "setting": "7",
+   "d10": 661,
+   "d50": 1149.8,
+   "d90": 1667.2,
+   "fines": 1.5,
+   "n": 2510,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "1d7164aa4802b13230113f4ce4bca8c3f1862a61627154853fc0172d87118ff4"
   }
  ]
 }
