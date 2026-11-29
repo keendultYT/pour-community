@@ -75,6 +75,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "8150ca0bc871d18872d2dabecc2ef2d47676fe002b0b8c3ead469da02e9e07a4"
+  },
+  {
+   "id": "mx1mp3wn54nu",
+   "at": 1795944016391,
+   "nick": "낙차큰케틀",
+   "tag": "9935",
+   "grinder": "Z pro",
+   "gkey": "zpro",
+   "burr": "Mavo",
+   "setting": "6",
+   "d10": 611.3,
+   "d50": 1128,
+   "d90": 1661.7,
+   "fines": 1.5,
+   "n": 4706,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "a342be7c4f185c619a4bcf41bb873a8c01a9be411560074033ef3ca4b65d6485"
   }
  ]
 }
