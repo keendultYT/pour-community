@@ -303,6 +303,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "b043b42be9c60bebdb7734936148ba27efead70b3855b8b38b46b893a91cfed3"
+  },
+  {
+   "id": "mxbuhksft5ji",
+   "at": 1796561763711,
+   "nick": "도희아빠",
+   "tag": "7194",
+   "grinder": "Millab m01",
+   "gkey": "millabm01",
+   "burr": "Pineapple Burr",
+   "setting": "70",
+   "d10": 617.5,
+   "d50": 968.6,
+   "d90": 1380,
+   "fines": 0.6,
+   "n": 314,
+   "method": "sheet",
+   "merged": 0,
+   "src": "grindscope",
+   "delH": "d93f7a7864bd67ee987ebf4667ae704e53af1a2f63bf531076a25b9221dd945f"
   }
  ]
 }
