@@ -322,6 +322,25 @@
    "merged": 0,
    "src": "grindscope",
    "delH": "d93f7a7864bd67ee987ebf4667ae704e53af1a2f63bf531076a25b9221dd945f"
+  },
+  {
+   "id": "mxo21yxgrrru",
+   "at": 1797300066580,
+   "nick": "indiaseo36",
+   "tag": "6504",
+   "grinder": "A2",
+   "gkey": "a2",
+   "burr": "",
+   "setting": "50",
+   "d10": 783.4,
+   "d50": 1262.6,
+   "d90": 1884,
+   "fines": 0.1,
+   "n": 396,
+   "method": "sheet",
+   "merged": 0,
+   "src": "grindscope",
+   "delH": "5d8245eac4b459ba8ebbb55eccc5ef44eb6edff69df560d372c2490ca00f64ab"
   }
  ]
 }
