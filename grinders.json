@@ -343,25 +343,6 @@
    "delH": "47480b5e716a3ebf520a7ffbd2f87d045b55ffd8ac64a8ce350be9b2e2d3c8f1"
   },
   {
-   "id": "mxo2a205ot7k",
-   "at": 1797300443813,
-   "nick": "indiaseo36",
-   "tag": "6504",
-   "grinder": "A2",
-   "gkey": "a2",
-   "burr": "",
-   "setting": "40",
-   "d10": 725.3,
-   "d50": 1028.4,
-   "d90": 1358.6,
-   "fines": 0.3,
-   "n": 185,
-   "method": "sheet",
-   "merged": 0,
-   "src": "grindscope",
-   "delH": "70baa564e6e674378eab8ec4495573f54e1eac0273f244d0694f139a69a4b6e8"
-  },
-  {
    "id": "mxo2eowj40mg",
    "at": 1797300660115,
    "nick": "indiaseo36",
