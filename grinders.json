@@ -343,23 +343,23 @@
    "delH": "47480b5e716a3ebf520a7ffbd2f87d045b55ffd8ac64a8ce350be9b2e2d3c8f1"
   },
   {
-   "id": "mxo29x9fb4be",
-   "at": 1797300437667,
+   "id": "mxo29yegm7y7",
+   "at": 1797300439144,
    "nick": "indiaseo36",
    "tag": "6504",
    "grinder": "A2",
    "gkey": "a2",
    "burr": "",
    "setting": "40",
-   "d10": 684.7,
-   "d50": 1004.1,
-   "d90": 1494.9,
-   "fines": 0.4,
-   "n": 340,
+   "d10": 704.1,
+   "d50": 1106.6,
+   "d90": 1468.1,
+   "fines": 0.3,
+   "n": 178,
    "method": "sheet",
    "merged": 0,
    "src": "grindscope",
-   "delH": "093b59e2424798738df493fd77fde27e81a7c73c8ce4e1485539f9a6925ba4bd"
+   "delH": "ff6c8dbac7ba28588c9e9af1287363288ebd9bbcc9912b6cad3ecc11da708b66"
   }
  ]
 }
