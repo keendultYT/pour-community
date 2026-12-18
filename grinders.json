@@ -474,6 +474,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "63752cac49160bfe3dc5acb87687b5856e0e7f854c75566828dbb69d12fc0220"
+  },
+  {
+   "id": "mxta0ipdjjrh",
+   "at": 1797615766705,
+   "nick": "미니마리모",
+   "tag": "6773",
+   "grinder": "A2",
+   "gkey": "a2",
+   "burr": "",
+   "setting": "15",
+   "d10": 564.2,
+   "d50": 841.7,
+   "d90": 1100.2,
+   "fines": 1.1,
+   "n": 1291,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "9c2c08060c4a2a310bbdfdcca6497f6c6430bba0d90b2b1c35da65c5e998301c"
   }
  ]
 }
