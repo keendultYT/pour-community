@@ -436,25 +436,6 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "1ecf15178c2ee1a882cdaedda0654d2f6a2703678b9b0c725bd22641fe593fa8"
-  },
-  {
-   "id": "mxtavi78brvb",
-   "at": 1797617212388,
-   "nick": "미니마리모",
-   "tag": "6773",
-   "grinder": "A2",
-   "gkey": "a2",
-   "burr": "",
-   "setting": "25",
-   "d10": 598.6,
-   "d50": 907.1,
-   "d90": 1252.8,
-   "fines": 0.9,
-   "n": 1459,
-   "method": "sheet",
-   "merged": 3,
-   "src": "grindscope",
-   "delH": "c07e17e14b541a51aa0f4de26812b6bd8f4ca7006aab36faf4fdb187de461bb5"
   }
  ]
 }
