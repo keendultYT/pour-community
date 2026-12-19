@@ -436,6 +436,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "1ecf15178c2ee1a882cdaedda0654d2f6a2703678b9b0c725bd22641fe593fa8"
+  },
+  {
+   "id": "mxu5wg7hqr8p",
+   "at": 1797669324557,
+   "nick": "스테디steady",
+   "tag": "5506",
+   "grinder": "lagom casa",
+   "gkey": "lagomcasa",
+   "burr": "",
+   "setting": "1.3.0",
+   "d10": 645.5,
+   "d50": 1197.9,
+   "d90": 2115.5,
+   "fines": 0.2,
+   "n": 2596,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "ee61324bd6ebbc376802b58039ab022edf54aa43a6269c57d705983d91658182"
   }
  ]
 }
