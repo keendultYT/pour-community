@@ -1,302 +1,329 @@
 {
- "2026-W47": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2026-W48": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2026-W49": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2026-W50": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2026-W51": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2026-W52": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2026-W53": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2027-W01": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2027-W02": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2027-W03": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2027-W04": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2027-W05": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2027-W06": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2027-W07": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- },
- "2027-W08": {
-  "recipe": "랜스 더블블룸 · 15g",
-  "pours": [
-   {
-    "target": 45,
-    "at": 0
-   },
-   {
-    "target": 90,
-    "at": 30
-   },
-   {
-    "target": 225,
-    "at": 60,
-    "targetMax": 240
-   }
-  ],
-  "endMin": 120,
-  "endMax": 150
- }
+  "2026-W47": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2026-W48": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2026-W49": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2026-W50": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2026-W51": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2026-W52": {
+    "recipe": "테츠 10푸어 · 20g",
+    "pours": [
+      {
+        "target": 30,
+        "at": 0
+      },
+      {
+        "target": 60,
+        "at": 30
+      },
+      {
+        "target": 90,
+        "at": 45
+      },
+      {
+        "target": 120,
+        "at": 60
+      },
+      {
+        "target": 150,
+        "at": 75
+      },
+      {
+        "target": 180,
+        "at": 90
+      },
+      {
+        "target": 210,
+        "at": 105
+      },
+      {
+        "target": 240,
+        "at": 120
+      },
+      {
+        "target": 270,
+        "at": 135
+      },
+      {
+        "target": 300,
+        "at": 150
+      }
+    ],
+    "endMin": 180,
+    "endMax": 210
+  },
+  "2026-W53": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2027-W01": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2027-W02": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2027-W03": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2027-W04": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2027-W05": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2027-W06": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2027-W07": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  },
+  "2027-W08": {
+    "recipe": "랜스 더블블룸 · 15g",
+    "pours": [
+      {
+        "target": 45,
+        "at": 0
+      },
+      {
+        "target": 90,
+        "at": 30
+      },
+      {
+        "target": 225,
+        "at": 60,
+        "targetMax": 240
+      }
+    ],
+    "endMin": 120,
+    "endMax": 150
+  }
 }
