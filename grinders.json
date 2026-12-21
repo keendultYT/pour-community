@@ -455,6 +455,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "ee61324bd6ebbc376802b58039ab022edf54aa43a6269c57d705983d91658182"
+  },
+  {
+   "id": "mxwrsdieelp2",
+   "at": 1797827018342,
+   "nick": "먼지청소",
+   "tag": "8354",
+   "grinder": "코만단테 40",
+   "gkey": "코만단테40",
+   "burr": "코니컬버",
+   "setting": "28",
+   "d10": 1501.1,
+   "d50": 2959.2,
+   "d90": 4530.1,
+   "fines": 0,
+   "n": 1873,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "110c005452d28989252d05caa73c59f3526a8c1158ca2bd8553aa2d675c784ad"
   }
  ]
 }
