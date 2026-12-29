@@ -512,6 +512,25 @@
    "merged": 3,
    "src": "grindscope",
    "delH": "f5fda538c3ee9174ac9ec9580fa723e9c6d7ef31ea7640559a090c7ee5556d60"
+  },
+  {
+   "id": "my90bnfwd3st",
+   "at": 1798566948716,
+   "nick": "리버런",
+   "tag": "6426",
+   "grinder": "FEMOBOOK A4Z",
+   "gkey": "femobooka4z",
+   "burr": "코니컬",
+   "setting": "140",
+   "d10": 757.2,
+   "d50": 1182,
+   "d90": 1678.1,
+   "fines": 1,
+   "n": 1918,
+   "method": "sheet",
+   "merged": 3,
+   "src": "grindscope",
+   "delH": "c7b3712431946315940d60c7ad6aa9fc8a39be250f8b43a94d12f2385a6f4a7a"
   }
  ]
 }
